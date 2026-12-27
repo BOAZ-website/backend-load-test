@@ -25,3 +25,5 @@
 ```bash
 git config core.hooksPath .githooks
 ```
+
+<!-- 봇 승인 시험. 머지하지 않음 -->
