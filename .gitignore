@@ -42,6 +42,8 @@ out/
 
 ### Env ###
 .env
+tokens.csv
+*.pem
 
 ### OS ###
 .DS_Store
